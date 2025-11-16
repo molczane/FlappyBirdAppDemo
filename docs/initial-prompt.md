@@ -77,7 +77,7 @@ Follow the methodology below step by step:
 
 ## Input:
 
-My goal is to create a flappy bird app with Compose Multiplatform Technology for the app and KTOR for the persistence layer. My goal is to be able to run it on iOS, Android, and Web, with the main focus on running it on the Web target, because I want to show it to my friends. App is intended to be fun, and I want to create a scoring system. Scoring system should only track the best scores and registered name connected to the score. The first screen of the app should be text input with a name and play button. Then there should be a game screen with a bird and a pipe. And finally, there should be a score screen with the best scores and the name connected to the score, and play again button. Which takes it to the first screen. You are already provided project structure. Investigate it and act accordingly to it. Some important info about the project can be found in the `README.md` file. 
+My goal is to create a flappy bird app with Compose Multiplatform Technology. My goal is to be able to run it on iOS, Android, and Web (wasmJs), with the main focus on running it on the Web (wasmJs) target, because I want to show it to my friends. App is intended to be fun. The first screen of the app should be a play button. Then there should be a game screen with a bird and a pipe. And finally, there should be a score screen with the scores in the current user session and play again button. Which takes it to the first screen. You are already provided project structure. Investigate it and act accordingly to it. Some important info about the project can be found in the `README.md` file. 
 
 ## Output:
 
